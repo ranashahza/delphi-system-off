@@ -1,3 +1,8 @@
-4
-https://raw.githubusercontent.com/ranashahza/delphi-system-off/main/Delphi_System_Off_v4.exe
-40397f5a78868b95068476b6baed4cb3
+5
+https://raw.githubusercontent.com/ranashahza/delphi-system-off/main/Delphi_System_Off_v5.exe
+cbf62ac189a6423721f53c3ab7b433f6
+- Delphi System Off v5
+- Hardware ID upgrade: Windows dobara karne se activation nahi tootegi
+- Ek hardware cheez (disk / board / network) badal jaye to bhi wohi key chalegi
+- Purani key chalegi, naya KeyGen nahi chahiye
+- Internet connection required
